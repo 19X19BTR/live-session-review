@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "live-session-review"
+version = "1.0.0"
+description = "直播场次复盘：订单与场次 CSV 进，指标、诊断结论和 HTML 报告出"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "唐瑞 (Tang Rui)" }]
+keywords = ["live-streaming", "ecommerce", "analytics", "report", "csv"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+]
+
+[project.scripts]
+live-review = "live_review.cli:main"
+
+[tool.setuptools]
+packages = ["live_review"]
