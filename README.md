@@ -1,5 +1,7 @@
 # 直播场次复盘
 
+[![CI](https://github.com/19X19BTR/live-session-review/actions/workflows/ci.yml/badge.svg)](https://github.com/19X19BTR/live-session-review/actions/workflows/ci.yml)
+
 一场直播结束，最麻烦的不是拉数据，而是**把数据变成「下一场改什么」**。
 
 这个工具吃两份 CSV（订单明细 + 场次明细），输出三样东西：终端里的即时摘要、一份能直接发给老板的 HTML 报告、一份机器可读的 JSON。
